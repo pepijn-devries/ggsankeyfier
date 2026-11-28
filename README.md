@@ -100,7 +100,7 @@ package, followed by alternatives.
 
 - Sankey diagram:
   - *Alluvial diagram*. Although arguably not the same as a Sankey
-    diagram, they are very similar. Differences ly in the type of data
+    diagram, they are very similar. Differences lie in the type of data
     (population of facts across categorical dimensions (alluvial) versus
     quantities in different states (Sankey)) Also, alluvial diagrams are
     always structured in stages (where the order does not matter),

@@ -99,7 +99,7 @@ if (requireNamespace("stringr")) {
 Piet GJ, Bentley JW, Jongbloed RH, Grundlehner A, Tamis JE, De Vries P (2024)
 A Cumulative Impact Assessment on the North Sea Capacity to Supply Ecosystem
 Services. Science of The Total Environment (498)
-\href{https://doi.org/10.1016/j.scitotenv.2024.174149}{DOI:10.1016/j.scitotenv.2024.174149}
+\doi{10.1016/j.scitotenv.2024.174149}
 }
 \seealso{
 Other prepping:
