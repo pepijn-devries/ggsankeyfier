@@ -1,4 +1,4 @@
-ggsankeyfier v0.1.8.0015
+ggsankeyfier 0.1.8.0016
 -------------
 
  * Added better stacking order features
@@ -9,12 +9,12 @@ ggsankeyfier v0.1.8.0015
  * Expanded / corrected documentation
  * Fix for [issue #23](https://github.com/pepijn-devries/ggsankeyfier/issues/23)
 
-ggsankeyfier v0.1.8
+ggsankeyfier 0.1.8
 -------------
 
  * Update in README and manual
 
-ggsankeyfier v0.1.7
+ggsankeyfier 0.1.7
 -------------
 
   * Initial release

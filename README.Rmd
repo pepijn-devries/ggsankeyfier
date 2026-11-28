@@ -34,6 +34,20 @@ The `ggsankeyfier` packages allows you to visualise your data as Sankey or Alluv
 A Sankey diagram is essentially a stacked bar plot, where the bands connect bars across
 stages (on the x-axis), to show how quantities flow between them.
 
+## Installation
+
+You can install the development version of ggsankeyfier from [GitHub](https://github.com/) with:
+
+``` r
+# install.packages("pak")
+pak::pak("pepijn-devries/ggsankeyfier")
+```
+Or get the CRAN version with:
+
+```{r eval=FALSE}
+install.packages("ggsankeyfier")
+```
+
 ## Why Use `ggsankeyfier`?
 
 `ggsankeyfier` allows you to add Sankey diagram layers to a `ggplot2::ggplot()`. The
@@ -56,19 +70,6 @@ As a reference a horizontal band representing the same quantity is shown. Note t
 orientation of the brush affects its appearance.
 
 ![Effectively visualising data flows requires a brush perpendicular to its path](https://raw.githubusercontent.com/pepijn-devries/ggsankeyfier/refs/heads/master/data-raw/brushangle.gif)
-
-
-## Installation
-
-> Get CRAN version
-```{r eval=FALSE}
-install.packages("ggsankeyfier")
-```
-
-> Get development version on github
-```{r eval=FALSE}
-devtools::install_github('pepijn-devries/ggsankeyfier')
-```
 
 ## Important Concepts
 
