@@ -71,6 +71,11 @@ This scale can be used to scale the centre of a Sankey edge. At one end
 of the scale the edge will be shaped like an hour glass, at the other
 end it will be shaped as an apple.
 
+## See also
+
+Other scales-keys:
+[`draw_key_sankeyedge()`](https://pepijn-devries.github.io/ggsankeyfier/reference/draw_key.md)
+
 ## Author
 
 Pepijn de Vries

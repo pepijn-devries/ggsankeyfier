@@ -113,6 +113,12 @@ object either node or edge positions are calculated respectively. These
 positions can be used to add additional layers (e.g., text or labels) to
 the plot.
 
+## See also
+
+Other geoms-positions:
+[`GeomSankeynode`](https://pepijn-devries.github.io/ggsankeyfier/reference/geom_sankeynode.md),
+[`GeomSankeysegment`](https://pepijn-devries.github.io/ggsankeyfier/reference/geom_sankeyedge.md)
+
 ## Author
 
 Pepijn de Vries

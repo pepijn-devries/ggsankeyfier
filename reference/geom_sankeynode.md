@@ -282,6 +282,12 @@ aesthetics are in bold)
 
 - alpha: A variable to control the opacity of an element.
 
+## See also
+
+Other geoms-positions:
+[`GeomSankeysegment`](https://pepijn-devries.github.io/ggsankeyfier/reference/geom_sankeyedge.md),
+[`PositionSankey`](https://pepijn-devries.github.io/ggsankeyfier/reference/position_sankey.md)
+
 ## Author
 
 Pepijn de Vries

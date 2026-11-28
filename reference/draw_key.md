@@ -35,6 +35,11 @@ draw_key_sankeynode(data, params, size)
 
 A grid grob.
 
+## See also
+
+Other scales-keys:
+[`scale_waist_continuous()`](https://pepijn-devries.github.io/ggsankeyfier/reference/scale_waist.md)
+
 ## Author
 
 Pepijn de Vries

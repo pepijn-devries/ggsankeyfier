@@ -85,6 +85,11 @@ Piet GJ, Bentley JW, Jongbloed RH, Grundlehner A, Tamis JE, De Vries P
 Supply Ecosystem Services. Science of The Total Environment (498)
 [DOI:10.1016/j.scitotenv.2024.174149](https://doi.org/10.1016/j.scitotenv.2024.174149)
 
+## See also
+
+Other prepping:
+[`pivot_stages_longer()`](https://pepijn-devries.github.io/ggsankeyfier/reference/pivot_stages_longer.md)
+
 ## Author
 
 Pepijn de Vries, Gerjan Piet, Jacob Bentley, Ruud Jongbloed, Anne

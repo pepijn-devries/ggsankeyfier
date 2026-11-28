@@ -335,6 +335,12 @@ aesthetics (required aesthetics are in bold)
   nodes. Small values will create a hour glass shape, whereas large
   values will produce an apple shape.
 
+## See also
+
+Other geoms-positions:
+[`GeomSankeynode`](https://pepijn-devries.github.io/ggsankeyfier/reference/geom_sankeynode.md),
+[`PositionSankey`](https://pepijn-devries.github.io/ggsankeyfier/reference/position_sankey.md)
+
 ## Author
 
 Pepijn de Vries

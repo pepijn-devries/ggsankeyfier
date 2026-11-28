@@ -25,13 +25,13 @@ Source:
 [`DESCRIPTION`](https://github.com/pepijn-devries/ggsankeyfier/blob/master/DESCRIPTION)
 
 de Vries P (2026). *ggsankeyfier: Create Sankey and Alluvial Diagrams
-Using 'ggplot2'*. R package version 0.1.8.0017,
+Using 'ggplot2'*. R package version 0.1.8.0018,
 <https://pepijn-devries.github.io/ggsankeyfier/>.
 
     @Manual{,
       title = {ggsankeyfier: Create Sankey and Alluvial Diagrams Using 'ggplot2'},
       author = {Pepijn {de Vries}},
       year = {2026},
-      note = {R package version 0.1.8.0017},
+      note = {R package version 0.1.8.0018},
       url = {https://pepijn-devries.github.io/ggsankeyfier/},
     }

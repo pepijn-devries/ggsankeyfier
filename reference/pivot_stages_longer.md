@@ -74,6 +74,11 @@ should appear in the Sankey.
 For more details see
 [`vignette("data_management")`](https://pepijn-devries.github.io/ggsankeyfier/articles/data_management.md)
 
+## See also
+
+Other prepping:
+[`ecosystem_services`](https://pepijn-devries.github.io/ggsankeyfier/reference/ecosystem_services.md)
+
 ## Author
 
 Pepijn de Vries
