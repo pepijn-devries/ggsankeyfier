@@ -1,24 +1,21 @@
 Package: ggsankeyfier
 Type: Package
 Title: Create Sankey and Alluvial Diagrams Using 'ggplot2'
-Version: 0.1.8.0018
-Authors@R: c(person("Pepijn", "de Vries", role = c("aut", "cre", "dtc"),
-    email = "pepijn.devries@outlook.com",
-    comment = c(ORCID = "0000-0002-7961-6646")),
-    person("Gerjan", "Piet", role = c("dtc"),
-    comment = c(ORCID = "0000-0003-0702-1624")),
-    person("Ruud", "Jongbloed", role = c("dtc"),
-    comment = c(ORCID = "0000-0002-9378-5382")),
-    person("Anne", "Grundlehner", role = c("dtc"),
-    comment = c(ORCID = "0000-0003-3375-3511")),
-    person("Jacqueline", "Tamis", role = c("dtc"),
-    comment = c(ORCID = "0000-0002-8206-5830")))
-Author:
-    Pepijn de Vries [aut, cre, dtc] (0000-0002-7961-6646),
-    Gerjan Piet [dtc] (0000-0003-0702-1624),
-    Ruud Jongbloed [dtc] (0000-0002-9378-5382),
-    Anne Grundlehner [dtc] (0000-0003-3375-3511),
-    Jacqueline Tamis [dtc] (0000-0002-8206-5830)
+Version: 0.1.9
+Authors@R:
+    c(
+      person("Pepijn", "de Vries", role = c("aut", "cre", "dtc"),
+             email = "pepijn.devries@outlook.com",
+             comment = c(ORCID = "0000-0002-7961-6646")),
+      person("Gerjan", "Piet", role = c("dtc"),
+             comment = c(ORCID = "0000-0003-0702-1624")),
+             person("Ruud", "Jongbloed", role = c("dtc"),
+             comment = c(ORCID = "0000-0002-9378-5382")),
+      person("Anne", "Grundlehner", role = c("dtc"),
+             comment = c(ORCID = "0000-0003-3375-3511")),
+             person("Jacqueline", "Tamis", role = c("dtc"),
+             comment = c(ORCID = "0000-0002-8206-5830"))
+    )
 Maintainer: Pepijn de Vries <pepijn.devries@outlook.com>
 Description: Sankey and alluvial diagrams visualise flows of quantities across
     stages in stacked bars. This package makes it easy to create such
@@ -46,6 +43,7 @@ Suggests:
     vdiffr
 License: GPL (>= 3)
 Encoding: UTF-8
+Language: en-GB
 LazyData: true
 Roxygen: list(markdown = TRUE)
 Collate: 

@@ -192,15 +192,15 @@ lists which parameters it can accept.
 \link[ggplot2:draw_key]{key glyphs}, to change the display of the layer in the legend.
 }}
 
-\item{slope}{Slope parameter (\code{numeric}) for the Bezier curves used to depict the edges.
+\item{slope}{Slope parameter (\code{numeric}) for the Bézier curves used to depict the edges.
 Any value between 0 and 1 will work nicely. Other non-zero values will also work.}
 
-\item{curve_weight}{Places weight on the Bezier curve. Values close to zero will
+\item{curve_weight}{Places weight on the Bézier curve. Values close to zero will
 pull the inflection point of the curve towards outgoing nodes. Values close to one
 will pull them towards incoming nodes. The default is 0.5, which will place the
 inflection point exactly in the middle of the connecting nodes.}
 
-\item{ncp}{Number of control points on the Bezier curve that forms the edge. Larger
+\item{ncp}{Number of control points on the Bézier curve that forms the edge. Larger
 numbers will result in smoother curves, but cost more computational time. Default is
 100.}
 }
@@ -209,12 +209,12 @@ Returns a \code{\link[ggplot2:layer]{ggplot2::layer()}} which can be added to a 
 }
 \description{
 \code{geom_sankeysegment()} draws a straight line between two connected nodes,
-\code{geom_sankeyedge()} draws a ribbon between nodes following a Bezier curved path.
+\code{geom_sankeyedge()} draws a ribbon between nodes following a Bézier curved path.
 If you combine the edges with \code{\link[=geom_sankeynode]{geom_sankeynode()}}, make sure that both use the
 same \code{position} object.
 }
 \details{
-This \code{ggplot2} layer connects between paired nodes via a Bezier curve. The width
+This \code{ggplot2} layer connects between paired nodes via a Bézier curve. The width
 of the curve is determined by its \code{y} aesthetic. It will be attempted to keep the
 width of the curve constant along its curved path, for the targeted graphics device.
 When the aspect ratio of the graphics device is altered after the plot is generated,
