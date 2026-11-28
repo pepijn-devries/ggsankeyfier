@@ -127,7 +127,7 @@ to zigzag. With values less than 1 will result in gentler slopes.
 ### Infliction Point
 
 You can also position the infliction point of the curve. By default it’s
-exactly at the center in between the two connecting nodes. By setting
+exactly at the centre in between the two connecting nodes. By setting
 the `curve_weight` parameter to values close to zero, the infliction
 point will move to the left. Values close to one will make it move to
 the right. You can set this parameter for each individual stage (the
@@ -148,7 +148,7 @@ p +
 We can also play with how much the curve is widened. By default the
 width of the curve is constant along the Bézier curve it follows. By
 setting the `waist` aesthetic, the width of the curve is blown up, or
-shrunk down at its center. There are also `scale_waist_*` functions
+shrunk down at its centre. There are also `scale_waist_*` functions
 (like
 [`scale_waist_continuous()`](https://pepijn-devries.github.io/ggsankeyfier/reference/scale_waist.md)),
 which allow you to adjust the appearance of the waist and its legend

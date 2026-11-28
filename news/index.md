@@ -1,6 +1,6 @@
 # Changelog
 
-## ggsankeyfier 0.1.8.0018
+## ggsankeyfier 0.1.9
 
 - Added better stacking order features
 - Added `curve_weight` parameter to

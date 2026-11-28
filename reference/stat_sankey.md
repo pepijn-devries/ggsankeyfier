@@ -81,13 +81,13 @@ stat_sankeynode(
 
 - slope:
 
-  Slope parameter (`numeric`) for the Bezier curves used to depict the
+  Slope parameter (`numeric`) for the Bézier curves used to depict the
   edges. Any value between 0 and 1 will work nicely. Other non-zero
   values will also work.
 
 - curve_weight:
 
-  Places weight on the Bezier curve. Values close to zero will pull the
+  Places weight on the Bézier curve. Values close to zero will pull the
   inflection point of the curve towards outgoing nodes. Values close to
   one will pull them towards incoming nodes. The default is 0.5, which
   will place the inflection point exactly in the middle of the
@@ -95,7 +95,7 @@ stat_sankeynode(
 
 - ncp:
 
-  Number of control points on the Bezier curve that forms the edge.
+  Number of control points on the Bézier curve that forms the edge.
   Larger numbers will result in smoother curves, but cost more
   computational time. Default is 100.
 

@@ -37,7 +37,7 @@ Sankey diagram:
   stage. When the nodes are split up, each half will have a width of
   `width / 2`.
 - `h_space`: is the horizontal space (specified in native units) between
-  split nodes (measured from the center of each half).
+  split nodes (measured from the centre of each half).
 - `v_space`: is the minimal vertical space between nodes measured in
   native units. Depending on the alignment of nodes this spacing might
   be stretched.
@@ -74,8 +74,8 @@ lines. The minimum space between nodes is controlled with `v_space`.
 When `align = 'top'` or `'bottom'`, nodes are aligned with the top or
 bottom guide line respectively, where the `v_space` will be constant.
 
-When `align = 'center'`, nodes are centered around the middle between
-the top and bottom guide lines, where `v_space` will be constant.
+When `align = 'center'`, nodes are centred around the middle between the
+top and bottom guide lines, where `v_space` will be constant.
 
 When you are working with `split_nodes = TRUE`, alignment will be a more
 tedious job.

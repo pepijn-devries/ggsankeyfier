@@ -2,7 +2,7 @@
 
 `geom_sankeysegment()` draws a straight line between two connected
 nodes, `geom_sankeyedge()` draws a ribbon between nodes following a
-Bezier curved path. If you combine the edges with
+Bézier curved path. If you combine the edges with
 [`geom_sankeynode()`](https://pepijn-devries.github.io/ggsankeyfier/reference/geom_sankeynode.md),
 make sure that both use the same `position` object.
 
@@ -257,13 +257,13 @@ geom_sankeyedge(
 
 - slope:
 
-  Slope parameter (`numeric`) for the Bezier curves used to depict the
+  Slope parameter (`numeric`) for the Bézier curves used to depict the
   edges. Any value between 0 and 1 will work nicely. Other non-zero
   values will also work.
 
 - curve_weight:
 
-  Places weight on the Bezier curve. Values close to zero will pull the
+  Places weight on the Bézier curve. Values close to zero will pull the
   inflection point of the curve towards outgoing nodes. Values close to
   one will pull them towards incoming nodes. The default is 0.5, which
   will place the inflection point exactly in the middle of the
@@ -271,7 +271,7 @@ geom_sankeyedge(
 
 - ncp:
 
-  Number of control points on the Bezier curve that forms the edge.
+  Number of control points on the Bézier curve that forms the edge.
   Larger numbers will result in smoother curves, but cost more
   computational time. Default is 100.
 
@@ -284,7 +284,7 @@ which can be added to a
 
 ## Details
 
-This `ggplot2` layer connects between paired nodes via a Bezier curve.
+This `ggplot2` layer connects between paired nodes via a Bézier curve.
 The width of the curve is determined by its `y` aesthetic. It will be
 attempted to keep the width of the curve constant along its curved path,
 for the targeted graphics device. When the aspect ratio of the graphics
