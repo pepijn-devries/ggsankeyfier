@@ -2,8 +2,10 @@
 
 ## Authors
 
-- **Pepijn de Vries**. Author, maintainer, data contributor.
-  [](https://orcid.org/0000-0002-7961-6646)
+- **[![Pepijn de
+  Vries](https://avatars.githubusercontent.com/u/13707449) Pepijn de
+  Vries](https://github.com/pepijn-devries/)**. Author, maintainer, data
+  contributor. [](https://orcid.org/0000-0002-7961-6646)
 
 - **Gerjan Piet**. Data contributor.
   [](https://orcid.org/0000-0003-0702-1624)
@@ -22,14 +24,14 @@
 Source:
 [`DESCRIPTION`](https://github.com/pepijn-devries/ggsankeyfier/blob/master/DESCRIPTION)
 
-de Vries P (2025). *ggsankeyfier: Create Sankey and Alluvial Diagrams
-Using 'ggplot2'*. R package version 0.1.8.0015,
+de Vries P (2026). *ggsankeyfier: Create Sankey and Alluvial Diagrams
+Using 'ggplot2'*. R package version 0.1.8.0017,
 <https://pepijn-devries.github.io/ggsankeyfier/>.
 
     @Manual{,
       title = {ggsankeyfier: Create Sankey and Alluvial Diagrams Using 'ggplot2'},
       author = {Pepijn {de Vries}},
-      year = {2025},
-      note = {R package version 0.1.8.0015},
+      year = {2026},
+      note = {R package version 0.1.8.0017},
       url = {https://pepijn-devries.github.io/ggsankeyfier/},
     }

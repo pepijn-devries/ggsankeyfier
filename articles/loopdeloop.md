@@ -18,6 +18,7 @@ the present vignette.
 For the examples we first need to prepare a basic plot:
 
 ``` r
+
 library(ggsankeyfier)
 library(ggplot2)
 theme_set(theme_light())
@@ -48,6 +49,7 @@ With the `+` operator we update the plot with the data that includes the
 feedback loop.
 
 ``` r
+
 es_subset_feedback <-
   es_subset |>
   rbind(
@@ -75,6 +77,7 @@ fictional self-referencing node. Again, in the context of the data, this
 self-reference does not make sense, but it serves as proof of principle.
 
 ``` r
+
 es_subset_selfref <-
   es_subset |>
   rbind(

@@ -33,11 +33,6 @@ geom_sankeynode(
 )
 ```
 
-## Format
-
-An object of class `GeomSankeynode` (inherits from `GeomBar`,
-`GeomRect`, `Geom`, `ggproto`, `gg`) of length 6.
-
 ## Arguments
 
 - mapping:

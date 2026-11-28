@@ -59,14 +59,6 @@ geom_sankeyedge(
 )
 ```
 
-## Format
-
-An object of class `GeomSankeysegment` (inherits from `GeomSegment`,
-`Geom`, `ggproto`, `gg`) of length 4.
-
-An object of class `GeomSankeyedge` (inherits from `GeomSankeysegment`,
-`GeomSegment`, `Geom`, `ggproto`, `gg`) of length 7.
-
 ## Arguments
 
 - mapping:

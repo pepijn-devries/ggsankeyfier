@@ -52,6 +52,7 @@ columns named `"activity_type"`, `"pressure_cat"`, `"biotic_group"` and
 format required for plotting as follows:
 
 ``` r
+
 ## first get a data set with a wide format:
 data(ecosystem_services)
 
@@ -75,6 +76,7 @@ additional columns that contain information that was not available in
 the wide format. Namely the columns `edge_id` and `connector`.
 
 ``` r
+
 names(es_long)
 #> [1] "RCSES"     "edge_id"   "connector" "node"      "stage"
 ```

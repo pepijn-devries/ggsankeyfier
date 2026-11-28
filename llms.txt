@@ -9,6 +9,24 @@ or Alluvial diagrams. A Sankey diagram is essentially a stacked bar
 plot, where the bands connect bars across stages (on the x-axis), to
 show how quantities flow between them.
 
+## Installation
+
+You can install the development version of ggsankeyfier from
+[GitHub](https://github.com/) with:
+
+``` r
+
+# install.packages("pak")
+pak::pak("pepijn-devries/ggsankeyfier")
+```
+
+Or get the CRAN version with:
+
+``` r
+
+install.packages("ggsankeyfier")
+```
+
 ## Why Use `ggsankeyfier`?
 
 `ggsankeyfier` allows you to add Sankey diagram layers to a
@@ -40,20 +58,6 @@ path](https://raw.githubusercontent.com/pepijn-devries/ggsankeyfier/refs/heads/m
 
 Effectively visualising data flows requires a brush perpendicular to its
 path
-
-## Installation
-
-> Get CRAN version
-
-``` r
-install.packages("ggsankeyfier")
-```
-
-> Get development version on github
-
-``` r
-devtools::install_github('pepijn-devries/ggsankeyfier')
-```
 
 ## Important Concepts
 
@@ -121,6 +125,7 @@ with Sankey edges and nodes are simply added to the plot using the
 `+`-operator:
 
 ``` r
+
 data("ecosystem_services")
 
 ggplot(ecosystem_services_pivot1,

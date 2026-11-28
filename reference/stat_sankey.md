@@ -36,14 +36,6 @@ stat_sankeynode(
 )
 ```
 
-## Format
-
-An object of class `StatSankeyedge` (inherits from `Stat`, `ggproto`,
-`gg`) of length 4.
-
-An object of class `StatSankeynode` (inherits from `Stat`, `ggproto`,
-`gg`) of length 3.
-
 ## Arguments
 
 - mapping:

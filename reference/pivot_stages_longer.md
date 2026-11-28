@@ -49,10 +49,10 @@ pivot_stages_longer(
 ## Value
 
 Returns a
-[dplyr::tibble](https://dplyr.tidyverse.org/reference/reexports.html)
-with all the selected columns from `data` pivoted. The stages will be
-listed in the column named `stage` and nodes in the column named `node`.
-The result will contain two new columns: a column named `connector`
+[dplyr::tibble](https://tibble.tidyverse.org/reference/tibble.html) with
+all the selected columns from `data` pivoted. The stages will be listed
+in the column named `stage` and nodes in the column named `node`. The
+result will contain two new columns: a column named `connector`
 indicating whether the row in the `tibble` reflects the source of an
 edge (value `'from'`) or destination of an edge (value `'to'`); and a
 column named `edge_id`, containing a unique identifier for each edge.

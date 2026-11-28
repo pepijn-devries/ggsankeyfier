@@ -6,6 +6,7 @@ Let’s start by setting up a simple plot to demonstrate stacking order
 options:
 
 ``` r
+
 library(ggsankeyfier)
 library(ggplot2)
 
@@ -27,6 +28,7 @@ a stacking order can be specified. Let’s start by demonstrating the
 ascending order (largest at the top):
 
 ``` r
+
 pos <- position_sankey(v_space = "auto", order = "ascending")
 p + geom_sankeyedge(aes(fill = service_section), position = pos) +
   geom_sankeynode(position = pos)
@@ -38,6 +40,7 @@ This will plot the nodes and edges in descending stacking order (largest
 at the bottom):
 
 ``` r
+
 pos <- position_sankey(v_space = "auto", order = "descending")
 p + geom_sankeyedge(aes(fill = service_section), position = pos) +
   geom_sankeynode(position = pos)
@@ -56,6 +59,7 @@ first arrange them by its aesthetics (in case of this example, the
 `fill` colour). Like so:
 
 ``` r
+
 pos <- position_sankey(order = "descending+", v_space = "auto", align = "justify")
 
 p + geom_sankeyedge(aes(fill = service_section), position = pos) +
@@ -83,6 +87,7 @@ The example below shows how you can write such a function and how it
 affects your plot.
 
 ``` r
+
 ## Definition of a custom ordering function:
 custom_order <- function(data) {
   

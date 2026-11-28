@@ -9,6 +9,7 @@ section. Here it is shown how nodes and edges can be decorated with the
 edges), and `alpha` aesthetics.
 
 ``` r
+
 library(ggsankeyfier)
 library(ggplot2)
 theme_set(theme_light())
@@ -50,6 +51,7 @@ positioning as the `geom_sankeyedge` or `geom_node` layers. To
 illustrate we first need a base plot onto which the layers can be added:
 
 ``` r
+
 pos <- position_sankey(v_space = "auto", order = "ascending", align = "justify")
 
 p <-
@@ -71,6 +73,7 @@ diagram. This is shown in the example below where a
 layer is added to the plot.
 
 ``` r
+
 p +
   geom_sankeynode(position = pos) +
   geom_segment(aes(col = service_section),
@@ -91,6 +94,7 @@ layer. This is because they are very similar but mostly just differ in
 the positioning and stats that are applied.
 
 ``` r
+
 p +
   geom_sankeyedge(aes(fill = service_section), position = pos) +
   geom_bar(position = pos, stat = "sankeynode")
@@ -109,6 +113,7 @@ slope of the curve can be controlled with the `slope` parameter. The
 curve becomes very steep when `slope = 1`:
 
 ``` r
+
 p +
   geom_sankeyedge(slope = 1, position = pos, mapping = aes(fill = service_section)) +
   geom_sankeynode(position = pos)
@@ -129,6 +134,7 @@ the right. You can set this parameter for each individual stage (the
 same is true for the `slope` parameter).
 
 ``` r
+
 p +
   geom_sankeyedge(curve_weight = c(0.1, 0.9), position = pos,
                   mapping = aes(fill = service_section)) +
@@ -149,6 +155,7 @@ which allow you to adjust the appearance of the waist and its legend
 keys.
 
 ``` r
+
 p +
   geom_sankeyedge(aes(waist = RCSES, fill = service_section), position = pos) +
   geom_sankeynode(position = pos)
@@ -167,6 +174,7 @@ work, you will use the same guide (`"legend"` in case of the example
 below) for both scales.
 
 ``` r
+
 p +
   geom_sankeyedge(aes(waist = RCSES, fill = RCSES), position = pos) +
   geom_sankeynode(position = pos) +
@@ -184,6 +192,7 @@ as the default theme. It is also possible to add themes directly to the
 plot:
 
 ``` r
+
 p +
   geom_sankeyedge(aes(fill = RCSES), position = pos) +
   geom_sankeynode(position = pos) +
@@ -197,6 +206,7 @@ the appropriate colour scale. Let’s add some turbo colours to our
 diagram:
 
 ``` r
+
 p +
   geom_sankeyedge(aes(fill = RCSES), position = pos) +
   geom_sankeynode(position = pos) +

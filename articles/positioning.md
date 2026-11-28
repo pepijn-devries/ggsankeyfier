@@ -17,6 +17,7 @@ In order to illustrate the positioning options,
 data is used which comes packaged with `ggsankeyfier`.
 
 ``` r
+
 library(ggplot2)
 library(ggsankeyfier)
 theme_set(theme_light())
@@ -44,6 +45,7 @@ Sankey diagram:
 This is illustrated in the following example:
 
 ``` r
+
 pos <- position_sankey(split_nodes = TRUE, align = "top",
                        width = 0.2, v_space = 0.15, h_space = 0.25)
 serv_plot <-
@@ -89,6 +91,7 @@ split is introduced automatically when edges flowing from and to a node
 are not equal.
 
 ``` r
+
 es_sub <- ecosystem_services_pivot2 |> subset(RCSES > quantile(RCSES, 0.9))
 ggplot(es_sub,
        aes(x = stage, y = RCSES, group = node, connector = connector, edge_id = edge_id)) +
@@ -121,6 +124,7 @@ object for positioning the labels.
 
 ``` r
 
+
 ## Start with subsetting to a less cluttered data set
 es_sub <-
   ecosystem_services |>
@@ -146,6 +150,7 @@ also need to adjust the justification of the text labels and expand the
 x scales.
 
 ``` r
+
 pos_text <- position_sankey(v_space = "auto", order = "descending", nudge_x = 0.1)
 p + geom_sankeyedge(aes(fill = service_section), position = pos) +
   geom_sankeynode(position = pos) +

@@ -23,11 +23,6 @@ position_sankey(
 )
 ```
 
-## Format
-
-An object of class `PositionSankey` (inherits from `Position`,
-`ggproto`, `gg`) of length 13.
-
 ## Arguments
 
 - width:
