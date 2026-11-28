@@ -265,6 +265,12 @@ ggplot(ecosystem_services_pivot1, aes(x = stage, y = RCSES, group = node,
   geom_sankeynode(v_space = "auto") +
   geom_sankeyedge(v_space = "auto")
 }
+\seealso{
+Other geoms-positions:
+\code{\link{GeomSankeynode}},
+\code{\link{PositionSankey}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{geoms-positions}

@@ -74,6 +74,11 @@ if (requireNamespace("ggplot2")) {
   p + scale_waist_binned(range = c(2, 0.1))
 }
 }
+\seealso{
+Other scales-keys:
+\code{\link[=draw_key_sankeyedge]{draw_key_sankeyedge()}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{scales-keys}

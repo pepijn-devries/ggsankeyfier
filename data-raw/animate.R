@@ -1,3 +1,5 @@
+if (!requireNamespace("gganimate"))
+  stop("Missing required gganimate package. Please install and try again")
 library(dplyr)
 library(gganimate)
 library(ggplot2)

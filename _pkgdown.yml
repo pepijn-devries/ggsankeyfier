@@ -1,6 +1,23 @@
 url: https://pepijn-devries.github.io/ggsankeyfier/
 template:
   bootstrap: 5
+reference:
+  - title: "Data Preparation & Example Datasets"
+    desc: "Functions for preparing data and example data"
+    contents:
+      - has_concept("prepping")
+  - title: "Core Plot Layers (Geoms & Positioning)"
+    desc: "Core geometry and positioning functions for ggplots"
+    contents:
+      - has_concept("geoms-positions")
+  - title: "Scales & Keys"
+    desc: "Functions for creating custom scales and keys"
+    contents:
+      - has_concept("scales-keys")
+  - title: "Stats & Extension Internals"
+    desc: "Functions and internals for handling plot stats"
+    contents:
+      - has_concept("stats-internals")
 authors:
   Pepijn de Vries:
     href: https://github.com/pepijn-devries/

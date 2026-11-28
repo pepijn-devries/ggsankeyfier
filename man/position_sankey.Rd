@@ -112,6 +112,12 @@ plot + geom_text(aes(label = sprintf("\%0.2f", RCSES)), stat = "sankeyedge", pos
 # position labels at the end of edges
 plot + geom_text(aes(label = sprintf("\%0.2f", RCSES)), stat = "sankeyedge", position = pos2)
 }
+\seealso{
+Other geoms-positions:
+\code{\link{GeomSankeynode}},
+\code{\link{GeomSankeysegment}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{geoms-positions}

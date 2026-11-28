@@ -1,5 +1,6 @@
 #' @name GeomSankeysegment
 #' @rdname geom_sankeyedge
+#' @family geoms-positions
 #' @export
 GeomSankeysegment <-
   ggplot2::ggproto(
@@ -15,6 +16,7 @@ GeomSankeysegment <-
 
 #' @name GeomSankeysegment
 #' @rdname geom_sankeyedge
+#' @family geoms-positions
 #' @export
 geom_sankeysegment <-
   function(mapping = NULL, data = NULL, stat = "sankeyedge",

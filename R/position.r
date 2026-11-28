@@ -79,6 +79,7 @@
 #' plot + geom_text(aes(label = sprintf("%0.2f", RCSES)), stat = "sankeyedge", position = pos2)
 #' @author Pepijn de Vries
 #' @include position_helpers.r
+#' @family geoms-positions
 #' @export
 PositionSankey <-
   ggplot2::ggproto(
@@ -96,6 +97,7 @@ PositionSankey <-
 
 #' @rdname position_sankey
 #' @name position_sankey
+#' @family geoms-positions
 #' @export
 position_sankey <-
   function(width = "auto", align = c("bottom", "top", "center", "justify"),

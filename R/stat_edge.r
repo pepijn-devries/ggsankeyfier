@@ -1,6 +1,7 @@
 #' @name StatSankeyedge
 #' @rdname stat_sankey
 #' @include position_helpers.r
+#' @family stats-internals
 #' @export
 StatSankeyedge <-
   ggplot2::ggproto(
@@ -25,6 +26,7 @@ StatSankeyedge <-
 
 #' @name stat_sankeyedge
 #' @rdname stat_sankey
+#' @family stats-internals
 #' @export
 stat_sankeyedge <-
   function(mapping = NULL, data = NULL, geom = "sankeyedge",

@@ -23,6 +23,7 @@
 #' @rdname geom_sankeynode
 #' @include draw_edges.r geom_segment.r geom_edge.r
 #' @include position_helpers.r
+#' @family geoms-positions
 #' @export
 GeomSankeynode <-
   ggplot2::ggproto(
@@ -44,6 +45,7 @@ GeomSankeynode <-
 
 #' @name geom_sankeynode
 #' @rdname geom_sankeynode
+#' @family geoms-positions
 #' @export
 geom_sankeynode <-
   function(mapping = NULL, data = NULL,

@@ -25,6 +25,7 @@
 #' p + stat_sankeynode()
 #' p + stat_sankeyedge()
 #' @author Pepijn de Vries
+#' @family stats-internals
 #' @export
 StatSankeynode <-
   ggplot2::ggproto(
@@ -35,6 +36,7 @@ StatSankeynode <-
 
 #' @name stat_sankeynode
 #' @rdname stat_sankey
+#' @family stats-internals
 #' @export
 stat_sankeynode <-
   function(mapping = NULL, data = NULL, geom = "sankeynode",

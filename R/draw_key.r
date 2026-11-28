@@ -14,6 +14,7 @@
 #' @name draw_key_sankeyedge
 #' @rdname draw_key
 #' @author Pepijn de Vries
+#' @family scales-keys
 #' @export
 draw_key_sankeyedge <- function(data, params, size) {
   data$linewidth <- data$linewidth %||% 0.5

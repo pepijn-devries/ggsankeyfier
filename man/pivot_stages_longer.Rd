@@ -76,6 +76,11 @@ ecosystem_services_p2 <-
     additional_aes_from = "service_section")
 
 }
+\seealso{
+Other prepping:
+\code{\link{ecosystem_services}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{prepping}
