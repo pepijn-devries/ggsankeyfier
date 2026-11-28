@@ -21,5 +21,7 @@ export(scale_waist_identity)
 export(scale_waist_manual)
 export(stat_sankeyedge)
 export(stat_sankeynode)
-importFrom(rlang,"%||%")
-importFrom(rlang,.data)
+importFrom(rlang,
+  "%||%",
+  .data
+)

@@ -31,7 +31,7 @@ converted into a \code{factor}. Set \code{invert_nodes} to \code{TRUE} if you wa
 order of the levels of the \code{factor}.}
 }
 \value{
-Returns a \link[dplyr:reexports]{dplyr::tibble} with all the selected columns from \code{data} pivoted.
+Returns a \link[dplyr:tibble]{dplyr::tibble} with all the selected columns from \code{data} pivoted.
 The stages will be listed in the column named \code{stage} and nodes in the column named
 \code{node}. The result will contain two new columns: a column named \code{connector} indicating
 whether the row in the \code{tibble} reflects the source of an edge (value \code{'from'}) or

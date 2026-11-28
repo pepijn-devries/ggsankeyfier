@@ -22,6 +22,22 @@ or Alluvial diagrams. A Sankey diagram is essentially a stacked bar
 plot, where the bands connect bars across stages (on the x-axis), to
 show how quantities flow between them.
 
+## Installation
+
+You can install the development version of ggsankeyfier from
+[GitHub](https://github.com/) with:
+
+``` r
+# install.packages("pak")
+pak::pak("pepijn-devries/ggsankeyfier")
+```
+
+Or get the CRAN version with:
+
+``` r
+install.packages("ggsankeyfier")
+```
+
 ## Why Use `ggsankeyfier`?
 
 `ggsankeyfier` allows you to add Sankey diagram layers to a
@@ -54,20 +70,6 @@ alt="Effectively visualising data flows requires a brush perpendicular to its pa
 <figcaption aria-hidden="true">Effectively visualising data flows
 requires a brush perpendicular to its path</figcaption>
 </figure>
-
-## Installation
-
-> Get CRAN version
-
-``` r
-install.packages("ggsankeyfier")
-```
-
-> Get development version on github
-
-``` r
-devtools::install_github('pepijn-devries/ggsankeyfier')
-```
 
 ## Important Concepts
 
@@ -104,7 +106,7 @@ package, followed by alternatives.
     whereas Sankey diagrams are not necessarily structured, but the
     order does matter
     <!-- See also  http://www.datasmith.org/2020/05/02/alluvial-plots-vs-sankey-diagrams and
-      https://datavizcatalogue.com/blog/sankey-diagrams-parallel-sets-alluvial-diagrams-whats-the-difference/ -->
+    https://datavizcatalogue.com/blog/sankey-diagrams-parallel-sets-alluvial-diagrams-whats-the-difference/ -->
   - *Bump diagram*. This is actually a special case of alluvial
     diagrams, where each node flows only to a single next node. Usually,
     the stacking order of nodes in each stage is determined by the size
