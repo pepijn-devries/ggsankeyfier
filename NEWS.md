@@ -1,4 +1,4 @@
-ggsankeyfier 0.1.8.0017
+ggsankeyfier 0.1.8.0018
 -------------
 
  * Added better stacking order features

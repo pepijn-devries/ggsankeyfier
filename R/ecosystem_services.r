@@ -65,6 +65,7 @@
 #'     scale_fill_viridis_c(option = "turbo", trans = "sqrt") +
 #'     theme_minimal()
 #' }
+#' @family prepping
 #' @name ecosystem_services
 #' @rdname ecosystem_services
 NULL
@@ -86,6 +87,7 @@ NULL
 #' `ecosystem_services_pivot1` is created from `ecosystem_services` using
 #' [pivot_stages_longer()] and can be used directly in a Sankey diagram (using
 #' [geom_sankeynode()] and [geom_sankeyedge()])
+#' @family prepping
 #' @name ecosystem_services_pivot1
 #' @rdname ecosystem_services
 NULL
@@ -95,6 +97,7 @@ NULL
 #' It is the same as `ecosystem_services_pivot1` with the exception of a distinct
 #' extra column `service_division` which allows for more detailed aesthetics in
 #' a Sankey diagram.
+#' @family prepping
 #' @name ecosystem_services_pivot2
 #' @rdname ecosystem_services
 NULL

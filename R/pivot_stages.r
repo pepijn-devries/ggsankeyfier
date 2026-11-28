@@ -56,6 +56,7 @@
 #'     additional_aes_from = "service_section")
 #'
 #' @author Pepijn de Vries
+#' @family prepping
 #' @export
 pivot_stages_longer <-
   function(data, stages_from, values_from, additional_aes_from, invert_nodes = FALSE) {

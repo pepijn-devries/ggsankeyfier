@@ -116,3 +116,4 @@ p + stat_sankeyedge()
 \author{
 Pepijn de Vries
 }
+\concept{stats-internals}

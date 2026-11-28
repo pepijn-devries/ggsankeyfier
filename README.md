@@ -14,7 +14,8 @@
 checks](https://badges.cranchecks.info/worst/ggsankeyfier.svg)](https://cran.r-project.org/web/checks/check_results_ggsankeyfier.html)
 [![ggsankeyfier status
 badge](https://pepijn-devries.r-universe.dev/badges/ggsankeyfier)](https://pepijn-devries.r-universe.dev/ggsankeyfier)
-[![codecov](https://codecov.io/gh/pepijn-devries/ggsankeyfier/graph/badge.svg?token=2AK9YA9UXR)](https://codecov.io/gh/pepijn-devries/ggsankeyfier)
+[![Codecov test
+coverage](https://codecov.io/gh/pepijn-devries/ggsankeyfier/graph/badge.svg)](https://app.codecov.io/gh/pepijn-devries/ggsankeyfier)
 <!-- badges: end -->
 
 The `ggsankeyfier` packages allows you to visualise your data as Sankey

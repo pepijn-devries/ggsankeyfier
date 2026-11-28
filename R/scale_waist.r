@@ -33,6 +33,7 @@
 #' @name scale_waist_continuous
 #' @rdname scale_waist
 #' @author Pepijn de Vries
+#' @family scales-keys
 #' @export
 scale_waist_continuous <- function(..., range = c(0, 1)) {
   rlang::warn(c("Legend is not really suitable for a continuous `waist` scale",
@@ -42,6 +43,7 @@ scale_waist_continuous <- function(..., range = c(0, 1)) {
 
 #' @name scale_waist_datetime
 #' @rdname scale_waist
+#' @family scales-keys
 #' @export
 scale_waist_datetime <- function(..., range = c(0, 1)) {
   ggplot2::datetime_scale("waist", palette = scales::rescale_pal(range), ...)
@@ -49,6 +51,7 @@ scale_waist_datetime <- function(..., range = c(0, 1)) {
 
 #' @name scale_waist_binned
 #' @rdname scale_waist
+#' @family scales-keys
 #' @export
 scale_waist_binned <- function(..., range = c(0, 1)) {
   ggplot2::binned_scale("waist", palette = scales::rescale_pal(range), ...)
@@ -56,6 +59,7 @@ scale_waist_binned <- function(..., range = c(0, 1)) {
 
 #' @name scale_waist_discrete
 #' @rdname scale_waist
+#' @family scales-keys
 #' @export
 scale_waist_discrete <- function(..., range = c(0, 1)) {
   ggplot2::discrete_scale("waist", palette = function(value) {
@@ -65,6 +69,7 @@ scale_waist_discrete <- function(..., range = c(0, 1)) {
 
 #' @name scale_waist_manual
 #' @rdname scale_waist
+#' @family scales-keys
 #' @export
 scale_waist_manual <- function (..., values = NULL, breaks = ggplot2::waiver()) {
   if (rlang::is_missing(values)) {
@@ -94,6 +99,7 @@ scale_waist_manual <- function (..., values = NULL, breaks = ggplot2::waiver()) 
 
 #' @name scale_waist_identity
 #' @rdname scale_waist
+#' @family scales-keys
 #' @export
 scale_waist_identity <- function (..., guide = "none") {
   ggplot2::continuous_scale("waist", palette = function(x) x,

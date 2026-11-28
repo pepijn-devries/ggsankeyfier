@@ -40,6 +40,11 @@ ggplot(data.frame(x = rnorm(100), groups = rep(letters[1:2], 2)),
   geom_histogram(key_glyph = draw_key_sankeynode, binwidth = 0.2)
 
 }
+\seealso{
+Other scales-keys:
+\code{\link[=scale_waist_continuous]{scale_waist_continuous()}}
+}
 \author{
 Pepijn de Vries
 }
+\concept{scales-keys}

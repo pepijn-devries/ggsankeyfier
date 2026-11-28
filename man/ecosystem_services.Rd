@@ -101,6 +101,11 @@ A Cumulative Impact Assessment on the North Sea Capacity to Supply Ecosystem
 Services. Science of The Total Environment (498)
 \href{https://doi.org/10.1016/j.scitotenv.2024.174149}{DOI:10.1016/j.scitotenv.2024.174149}
 }
+\seealso{
+Other prepping:
+\code{\link[=pivot_stages_longer]{pivot_stages_longer()}}
+}
 \author{
 Pepijn de Vries, Gerjan Piet, Jacob Bentley, Ruud Jongbloed, Anne Grundlehner, Jacqueline Tamis
 }
+\concept{prepping}

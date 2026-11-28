@@ -46,6 +46,7 @@
 #' @rdname geom_sankeyedge
 #' @author Pepijn de Vries
 #' @include scale_waist.r draw_edges.r geom_segment.r
+#' @family geoms-positions
 #' @export
 GeomSankeyedge <-
   ggplot2::ggproto(
@@ -73,6 +74,7 @@ GeomSankeyedge <-
 
 #' @name geom_sankeyedge
 #' @rdname geom_sankeyedge
+#' @family geoms-positions
 #' @export
 geom_sankeyedge <-
   function(mapping = NULL, data = NULL, stat = "sankeyedge",
